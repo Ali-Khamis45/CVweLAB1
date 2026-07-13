@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Datasets
+dataset/
+
+# Large Model Checkpoints (exclude small history files)
+checkpoints/*.pth
+checkpoints/*.bin
+checkpoints/*.tar
+
+# Flask static uploads
+static/uploads/*
+!static/uploads/.gitkeep
+
+# IDE and system directories
+.idea/
+.vscode/
+.gemini/
+.agents/
+.system_generated/
+.tempmediaStorage/
+*.log

@@ -1,0 +1,17 @@
+              precision    recall  f1-score   support
+
+         dew       0.91      0.97      0.94       105
+     fogsmog       0.85      0.95      0.90       128
+       frost       0.84      0.69      0.76        71
+       glaze       0.73      0.75      0.74        96
+        hail       0.99      0.87      0.92        89
+   lightning       0.92      1.00      0.96        56
+        rain       0.74      0.90      0.81        79
+     rainbow       1.00      0.94      0.97        35
+        rime       0.78      0.92      0.84       174
+   sandstorm       1.00      0.83      0.91       104
+        snow       0.91      0.57      0.70        93
+
+    accuracy                           0.86      1030
+   macro avg       0.88      0.85      0.86      1030
+weighted avg       0.87      0.86      0.85      1030

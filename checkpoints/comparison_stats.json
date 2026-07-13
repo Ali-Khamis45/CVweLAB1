@@ -1,0 +1,16 @@
+{
+    "vgg": {
+        "total_params": 134314059,
+        "trainable_params": 119590923,
+        "train_time_sec": 466.5540225505829,
+        "best_val_acc": 0.8542274052478134,
+        "test_acc": 0.8553398058252427
+    },
+    "densenet": {
+        "total_params": 6965131,
+        "trainable_params": 11275,
+        "train_time_sec": 239.61486554145813,
+        "best_val_acc": 0.8522837706511176,
+        "test_acc": 0.8514563106796117
+    }
+}
