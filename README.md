@@ -62,6 +62,21 @@ Use the `--no_freeze` flag if you wish to run full fine-tuning (backpropagation 
 
 ---
 
+## 📊 Experimental Results & Model Performance
+
+The comparison script was run for 5 epochs on an **NVIDIA GeForce RTX 3060 Laptop GPU** using PyTorch and CUDA. Below is the side-by-side performance of both networks:
+
+| Metric | VGG-16 (with Batch Normalization) | DenseNet-121 | Recommended Choice |
+| :--- | :--- | :--- | :--- |
+| **Total Parameters** | 134,314,059 (~134.3M) | 6,965,131 (~6.97M) | **DenseNet-121** (19x smaller) |
+| **Trainable Parameters** | 119,590,923 (~119.5M) | 11,275 (~11k) | **DenseNet-121** (10,600x fewer) |
+| **Training Time (5 epochs)** | 466.55 seconds (~7.8 min) | **239.61 seconds** (~4.0 min) | **DenseNet-121** (2x faster) |
+| **Best Validation Accuracy** | **85.42%** | 85.23% | **VGG-16 (BN)** (+0.19%) |
+| **Test Set Accuracy** | **85.53%** | 85.15% | **VGG-16 (BN)** (+0.38%) |
+| **Checkpoints Size on Disk** | ~1.49 GB | **~28.5 MB** | **DenseNet-121** (50x smaller) |
+
+---
+
 ## 📈 Deliverables & Artifacts
 
 After executing the pipeline, the following files will be saved:
